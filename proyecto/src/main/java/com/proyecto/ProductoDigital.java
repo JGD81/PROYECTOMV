@@ -27,6 +27,7 @@ public class ProductoDigital extends Producto {
     @Override
     public double calcularPrecioFinal(){
         //Suponemos un 5 % de descuento para productos digitales
-        return super.calcularPrecioFinal() * 0.95;
+        double precio = super.calcularPrecioFinal() * 0.95;
+        return Math.round(precio * 100.0) / 100.0;
     }
 }

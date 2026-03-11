@@ -6,7 +6,7 @@ public class ProductoDigital extends Producto {
     //Constructor
     public ProductoDigital (String nombre, double precio, double tamanioDescarga){
         super(nombre, precio);
-        this.tamanioDescarga = tamanioDescarga;
+        setTamanioDescarga(tamanioDescarga); //Corregido por test CP-08
     }
 
     //Getters
@@ -28,6 +28,6 @@ public class ProductoDigital extends Producto {
     public double calcularPrecioFinal(){
         //Suponemos un 5 % de descuento para productos digitales
         double precio = super.calcularPrecioFinal() * 0.95;
-        return Math.round(precio * 100.0) / 100.0;
+        return Math.round(precio * 100.0) / 100.0; //Corregido por Test
     }
 }

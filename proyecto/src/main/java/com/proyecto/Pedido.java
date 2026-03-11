@@ -36,6 +36,11 @@ public class Pedido {
 
     public double calcularTotal(){
         double total = 0;
+
+        if(productos == null){ //Corregido por test CP-09
+            return 0;
+        }
+
         for (Producto p : productos) {
             total = total + p.calcularPrecioFinal();
         }

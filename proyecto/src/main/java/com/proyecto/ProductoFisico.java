@@ -6,7 +6,7 @@ public class ProductoFisico extends Producto {
     //Constructor con parámetros de la clase
     public ProductoFisico(String nombre, double precio, double costeEnvio){
         super(nombre, precio);
-        this.costeEnvio = costeEnvio;
+        setCosteEnvio(costeEnvio); //Corregido por Test
     }
 
     //Getters 

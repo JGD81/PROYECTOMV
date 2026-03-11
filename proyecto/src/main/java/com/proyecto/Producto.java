@@ -14,7 +14,7 @@ public class Producto {
     //Constructor con parámetros
     public Producto(String nombre, double precio){
         this.nombre = nombre;
-        this.precio = precio;
+        setPrecio(precio); //Corregido por test
     }
 
     //Getters
